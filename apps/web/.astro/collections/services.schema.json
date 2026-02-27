@@ -1,0 +1,55 @@
+{
+  "$ref": "#/definitions/services",
+  "definitions": {
+    "services": {
+      "type": "object",
+      "properties": {
+        "ctaLabel": {
+          "type": "string",
+          "default": "Request a quote"
+        },
+        "featured": {
+          "type": "boolean",
+          "default": false
+        },
+        "icon": {
+          "type": "string",
+          "enum": [
+            "support",
+            "security",
+            "cloud",
+            "backup"
+          ]
+        },
+        "image": {
+          "type": "string"
+        },
+        "imageAlt": {
+          "type": "string"
+        },
+        "order": {
+          "type": "number",
+          "default": 99
+        },
+        "summary": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "$schema": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "icon",
+        "image",
+        "imageAlt",
+        "summary",
+        "title"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

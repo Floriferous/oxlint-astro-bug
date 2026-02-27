@@ -1,0 +1,14 @@
+{
+  "name": "oxlint-astro-bug",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "pnpm --dir apps/web sync",
+    "check": "pnpm --dir apps/web check",
+    "lint:types": "oxlint --type-aware --deny-warnings apps/web/src/pages/rss.xml.ts"
+  },
+  "devDependencies": {
+    "oxlint": "1.50.0",
+    "oxlint-tsgolint": "0.15.0"
+  }
+}
